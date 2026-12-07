@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DocuMind: RAG + Agents over SEC 10-K Filings, with an Evaluation Harness
 
 [![CI](https://github.com/YOUR_USERNAME/documind/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/documind/actions)
@@ -90,3 +91,7 @@ docker/      Dockerfile + compose (API + Qdrant)
 
 ## License
 MIT
+=======
+# DocuMind
+Most candidates' LLM projects are "chat with your PDF" demos built on a tutorial. Hiring managers have seen hundreds of them. What stands out is evidence that you can measure, improve, and ship an LLM system.
+>>>>>>> 00a22e637719fc667a60499747d5385aa3978e1f
