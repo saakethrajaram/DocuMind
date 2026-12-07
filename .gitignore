@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+data/*
+!data/.gitkeep
+eval/results/*
+!eval/results/baseline.json
+!eval/results/.gitkeep

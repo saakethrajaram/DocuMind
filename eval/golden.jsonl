@@ -1,0 +1,1 @@
+{"id": "q000", "question": "REPLACE ME: e.g. What was Apple's total net sales in fiscal 2024?", "reference_answer": "REPLACE ME", "evidence": ["REPLACE with a verbatim snippet from the filing"], "type": "numeric", "filters": {"ticker": "AAPL"}}

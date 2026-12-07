@@ -1,0 +1,8 @@
+{"id": "m1", "question": "What were Acme Corp's total net sales in fiscal 2025?", "reference_answer": "$120.5 billion", "evidence": ["total net sales were $120.5 billion"], "type": "numeric"}
+{"id": "m2", "question": "How many employees did Acme Corp have?", "reference_answer": "About 48,000", "evidence": ["approximately 48,000 full-time employees"], "type": "factual"}
+{"id": "m3", "question": "What is Globex Inc's operating income in fiscal 2025?", "reference_answer": "$9.2 billion", "evidence": ["operating income of $9.2 billion"], "type": "numeric"}
+{"id": "m4", "question": "How many distribution centers does Globex operate?", "reference_answer": "214 across 31 countries", "evidence": ["214 distribution centers across 31 countries"], "type": "factual"}
+{"id": "m5", "question": "What share of Globex revenue is in euros and yen?", "reference_answer": "About 35%", "evidence": ["roughly 35% of revenue is denominated in euros and yen"], "type": "factual"}
+{"id": "m6", "question": "How much did Globex spend on share repurchases?", "reference_answer": "$2.1 billion", "evidence": ["repurchased 12.4 million shares of common stock for $2.1 billion"], "type": "numeric"}
+{"id": "m7", "question": "Compare Acme's R&D spending to its net sales.", "reference_answer": "R&D was $14.3B, 11.9% of net sales", "evidence": ["research and development expense was $14.3 billion"], "type": "multi_hop"}
+{"id": "m8", "question": "What was Initech's revenue in 2025?", "reference_answer": "Unanswerable", "evidence": [], "type": "unanswerable"}
